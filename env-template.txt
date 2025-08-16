@@ -1,0 +1,49 @@
+# ===========================================
+# Voice-to-Slide Generator Environment Variables
+# ===========================================
+
+# OpenAI API Configuration
+# Get your API key from: https://platform.openai.com/account/api-keys
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Supabase Configuration
+# Create a project at: https://supabase.com
+# Get these values from your project settings > API
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url_here
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key_here
+
+# ===========================================
+# Setup Instructions:
+# ===========================================
+
+# 1. OpenAI Setup:
+#    - Go to https://platform.openai.com/account/api-keys
+#    - Create a new API key
+#    - Replace "your_openai_api_key_here" with your actual key
+#    - Make sure you have credits/billing set up
+
+# 2. Supabase Setup:
+#    - Go to https://supabase.com and create a new project
+#    - Wait for project to finish setting up
+#    - Go to Settings > API in your Supabase dashboard
+#    - Copy your Project URL and replace "your_supabase_project_url_here"
+#    - Copy your anon public key and replace "your_supabase_anon_key_here"
+#    
+# 3. Supabase Storage Setup:
+#    - In your Supabase dashboard, go to Storage
+#    - Create a new bucket called "audio-uploads"
+#    - Make sure the bucket is set to public (or configure RLS policies)
+
+# ===========================================
+# Example (DO NOT USE THESE VALUES):
+# ===========================================
+# OPENAI_API_KEY=sk-proj-abc123...
+# NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+# NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+
+# ===========================================
+# Security Notes:
+# ===========================================
+# - Never commit this file to version control
+# - Keep your API keys secure and private
+# - Regenerate keys if you suspect they've been compromised
